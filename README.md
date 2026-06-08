@@ -146,7 +146,7 @@ pyinstaller --onefile --windowed --name "EnglishVocab" main.py
 
 ## 👤 作者
 
-Created with ❤️ by [Your Name]
+Created with ❤️ by Jiaqi Wang
 
 ## 🙏 致谢
 
